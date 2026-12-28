@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "christian-open-library": {
+      "type": "http",
+      "url": "https://mcp.christianopenlibrary.org/mcp"
+    }
+  }
+}

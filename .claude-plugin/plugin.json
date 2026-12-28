@@ -1,0 +1,19 @@
+{
+  "name": "christian-open-library",
+  "displayName": "Christian Open Library",
+  "version": "1.0.0",
+  "description": "Search 62,390 works, mostly Christian, and quote them word for word with a link to check each quote. Ask what a writer or church taught, how old writers read a verse, what a Greek or Hebrew word means, or who really said a quotation.",
+  "author": {
+    "name": "Christian Open Library",
+    "email": "hello@christianopenlibrary.org",
+    "url": "https://christianopenlibrary.org/"
+  },
+  "homepage": "https://christianopenlibrary.org/",
+  "license": "MIT",
+  "keywords": ["christian", "theology", "church history", "bible", "library"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://christianopenlibrary.org/setup.html",
+  "supportUrl": "https://christianopenlibrary.org/setup.html#help",
+  "privacyPolicyUrl": "https://christianopenlibrary.org/privacy.html",
+  "termsOfServiceUrl": "https://christianopenlibrary.org/terms.html"
+}
