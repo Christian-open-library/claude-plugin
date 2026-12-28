@@ -23,7 +23,9 @@ Add the plugin, open its Connectors tab and connect Christian Open Library. Sign
 
 ## What it sends
 
-The plugin is four sets of written instructions and the address of the library's connector, mcp.christianopenlibrary.org. It runs no code on your computer. When you ask a question, Claude sends the connector a search, a quotation to check or a page to open. The connector never sees your whole conversation or your files. It doesn't log your search words. Voyage AI, a search service, gets the search words to rank the results. When you open a printed page, the picture comes from the Internet Archive. The [privacy page](https://christianopenlibrary.org/privacy.html) has the details.
+The plugin is four sets of written instructions and the address of the library's connector, mcp.christianopenlibrary.org. It runs no code on your computer. When you ask a question, Claude sends the connector a search, a quotation to check or a page to open. The connector never sees your whole conversation or your files. Voyage AI, a search service, gets the search words to rank the results. When you open a printed page, the picture comes from the Internet Archive.
+
+WorkOS, the sign-in service, keeps your email address until you ask us to delete your account. The library keeps a log of requests for 12 months. The log has no email address and no search words in it. The [privacy page](https://christianopenlibrary.org/privacy.html) has the details.
 
 ## Help and rules
 
